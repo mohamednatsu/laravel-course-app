@@ -50,6 +50,12 @@
                         <a href="{{ route('posts.edit', $post['id']) }}" class="btn btn-warning">Edit Post</a>
 
 
+                        <form method="POST" action="{{ route('posts.destroy', $post['id']) }}">
+                            @csrf
+                            @method('DELETE')
+                            <button type="submit" class="btn btn-danger">Delete</button>
+                        </form>
+
                     </div>
                 </div>
             @endforeach

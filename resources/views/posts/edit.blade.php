@@ -27,7 +27,7 @@
 
                 <form action="{{ route('posts.update', $post['id']) }}" method="POST">
                     @csrf
-
+                    @method('PUT')
                     <!-- User Name -->
                     <div class="form-group mb-3">
                         <label class="font-weight-bold">User Name</label>
